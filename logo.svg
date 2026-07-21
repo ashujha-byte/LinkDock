@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="ldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#ldGrad)" stroke-width="9" stroke-linecap="round">
+    <rect x="14" y="34" width="38" height="32" rx="16" transform="rotate(-35 33 50)"/>
+    <rect x="48" y="34" width="38" height="32" rx="16" transform="rotate(-35 67 50)"/>
+  </g>
+</svg>
